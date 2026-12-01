@@ -91,13 +91,17 @@ export default function AboutPage() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
           <div className="bg-white p-6 rounded-lg shadow-md text-center">
-            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Gabriela Somaini</h3>
+            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Dra. Gabriela Somaini</h3>
             <p style={{ color: "#246142" }}>Farmacéutica</p>
           </div>
 
           <div className="bg-white p-6 rounded-lg shadow-md text-center">
             <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Pedro Aredes</h3>
             <p style={{ color: "#246142" }}>Fundador & Director General</p>
+          </div>
+          <div className="bg-white p-6 rounded-lg shadow-md text-center">
+            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Dra. Irina Kristof</h3>
+            <p style={{ color: "#246142" }}>Gerencia</p>
           </div>
 
           <div className="bg-white p-6 rounded-lg shadow-md text-center">
@@ -111,14 +115,10 @@ export default function AboutPage() {
           </div>
 
           <div className="bg-white p-6 rounded-lg shadow-md text-center">
-            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Agustina Bulacio</h3>
-            <p style={{ color: "#246142" }}>Dermoconsejera</p>
+            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Agostina Córdoba</h3>
+            <p style={{ color: "#246142" }}>Auxiliar farmacéutica</p>
           </div>
 
-          <div className="bg-white p-6 rounded-lg shadow-md text-center">
-            <h3 className={`text-xl font-bold mb-1 ${baskerville.className}`}>Christian Cruz</h3>
-            <p style={{ color: "#246142" }}>Auxiliar farmacéutico</p>
-          </div>
         </div>
       </div>
     </div>
