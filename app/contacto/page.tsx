@@ -2,7 +2,7 @@
 
 import type React from "react"
 import { useState } from "react"
-import { Phone, Mail, MapPin, Clock } from "lucide-react"
+import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react"
 import { Libre_Baskerville } from "next/font/google"
 
 const baskerville = Libre_Baskerville({
@@ -80,15 +80,27 @@ export default function ContactPage() {
               <MapPin size={24} className="text-green-700 mr-4 mt-1" />
               <div>
                 <h3 className="font-bold mb-1">Dirección</h3>
-                <p>Galería Mercato, San Lorenzo y Cariola, Yerba Buena, Tucuman, Argentina</p>
+                <p>San Lorenzo 207, Galería Mercato (esquina Cariola), Yerba Buena, Tucumán</p>
               </div>
             </div>
 
             <div className="flex items-start">
               <Phone size={24} className="text-green-700 mr-4 mt-1" />
               <div>
-                <h3 className="font-bold mb-1">Teléfono</h3>
-                <p>+54 9 381 454-7817</p>
+                <h3 className="font-bold mb-1">Teléfonos fijos</h3>
+                <ul>
+                  <li><a className="underline" href="tel:+543812575591">(0381) 257-5591</a></li>
+                  <li><a className="underline" href="tel:+543812602602">(0381) 260-2602</a></li>
+                </ul>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <MessageCircle size={24} className="text-green-700 mr-4 mt-1" />
+              <div>
+                <h3 className="font-bold mb-1">WhatsApp</h3>
+                <a href="https://wa.me/5493814547817" target="_blank" rel="noopener noreferrer" className="underline">
+                  (381) 454-7817
+                </a>
               </div>
             </div>
 
@@ -104,7 +116,7 @@ export default function ContactPage() {
               <Clock size={24} className="text-green-700 mr-4 mt-1" />
               <div>
                 <h3 className="font-bold mb-1">Horarios de atención</h3>
-                <p>Abierto todos los días de 8:00 a 00:00</p>
+                <p>Abierto todos los días de 8:00 a medianoche</p>
               </div>
             </div>
           </div>
