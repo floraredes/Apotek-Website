@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Reseñas de Farmacia Apotek
+
+La portada enlaza a la ficha de Farmacia Apotek (San Lorenzo 207, Yerba Buena) en Google Maps.
+Para mostrar las reseñas en la portada, creá un widget independiente de Google Reviews en Elfsight,
+asociado a esa misma ficha. Seleccioná el orden «más recientes primero» y no filtres por puntuación.
+Copiá el UUID del código de instalación (solo lo que sigue a elfsight-app-) en la variable
+`NEXT_PUBLIC_APOTEK_ELFSIGHT_WIDGET_ID` de Vercel y volvé a compilar. Usá una Preview antes de producción.
+Sin un UUID válido, la página solo muestra el enlace a Google y no carga ningún script de Elfsight.
+No reutilices el widget de Esencial. Verificá en Preview la ficha, el orden y la carga en móvil.
+Elfsight puede tardar hasta 72 horas en mostrar reseñas nuevas.

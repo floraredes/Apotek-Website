@@ -29,20 +29,24 @@ export default function Hero() {
           {/* Hero principal */}
           <div className="max-w-2xl md:mr-8">
             <h1 className={`text-4xl md:text-6xl font-bold mb-4 ${baskerville.className}`}>
-              Más que una farmacia, un espacio para vos
+              Farmacia Apotek en Yerba Buena
             </h1>
             <p className="text-lg md:text-xl mb-8">
-              Descubre nuestra selección boutique de productos naturales, dermocosmética y medicamentos, con atención
-              personalizada y asesoramiento profesional.
+              Más que una farmacia, un espacio para vos. Atención farmacéutica y dermocosmética en Galería Mercato.
+            </p>
+            <p className="mb-6 text-base font-semibold md:text-lg">
+              San Lorenzo 207 · Todos los días de 8:00 a medianoche
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link
-                href="/nosotros"
+              <a
+                href="https://wa.me/5493814547817"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-block py-2 px-6 rounded-md font-medium transition-colors"
                 style={{ backgroundColor: "#246142", color: "white" }}
               >
-                Conócenos
-              </Link>
+                Consultar por WhatsApp
+              </a>
               <Link
                 href="/servicios"
                 className="inline-block py-2 px-6 rounded-md font-medium transition-colors border-2"
@@ -71,8 +75,8 @@ export default function Hero() {
           </div>
           {/* Anuncio E-commerce */}
           <div className="mt-10 md:mt-0 md:max-w-md w-full md:w-[380px] p-6 rounded-lg shadow-lg" style={{ background: "rgba(255,255,255,0.90)", color: "#246142" }}>
-            <h2 className={`text-3xl md:text-4xl font-bold mb-2 ${baskerville.className}`}>¡Ya abrimos nuestro E-commerce!</h2>
-            <p className="mb-4 text-base md:text-lg">Ahora podés comprar online en la red de farmacias a la que pertenecemos.</p>
+            <h2 className={`text-3xl md:text-4xl font-bold mb-2 ${baskerville.className}`}>Comprá online en FarmaRed24</h2>
+            <p className="mb-4 text-base md:text-lg">Encontrá dermocosmética, perfumería y productos de cuidado personal en la tienda online de nuestra red.</p>
             <a
               href="https://www.farmared24.com.ar/"
               target="_blank"
@@ -80,7 +84,7 @@ export default function Hero() {
               className="inline-flex items-center py-2 px-6 rounded-md font-semibold transition-colors"
               style={{ backgroundColor: "#246142", color: "white", boxShadow: "0 2px 8px rgba(36,97,66,0.10)" }}
             >
-              Ir al E-commerce
+              Ver tienda online
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="ml-2" style={{ width: 20, height: 20 }}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>

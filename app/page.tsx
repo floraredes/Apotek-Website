@@ -2,6 +2,7 @@ import Hero from "@/components/hero"
 import AboutPreview from "@/components/about-preview"
 import ServicesPreview from "@/components/services-preview"
 import InstagramFeed from "@/components/instagram-feed"
+import GoogleReviews from "@/components/google-reviews"
 import { Libre_Baskerville } from "next/font/google"
 
 const baskerville = Libre_Baskerville({
@@ -32,7 +33,7 @@ export default function Home() {
               className="inline-block py-3 px-8 rounded-md font-medium transition-colors"
               style={{ backgroundColor: "#246142", color: "white" }}
             >
-              Conoce más sobre nosotros
+              Conocé más sobre nosotros
             </a>
           </div>
         </div>
@@ -40,6 +41,7 @@ export default function Home() {
 
       <AboutPreview />
       <ServicesPreview />
+      <GoogleReviews />
       <InstagramFeed />
     </>
   )

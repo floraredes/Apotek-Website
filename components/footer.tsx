@@ -64,15 +64,22 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-4">Horarios</h4>
             <ul className="space-y-2">
               <li>Abierto todos los días</li>
-              <li>De 8:00 a 00:00</li>
+              <li>De 8:00 a medianoche</li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-lg font-bold mb-4">Contacto</h4>
             <address className="not-italic">
-              <p className="mb-2">Galería Mercato, San Lorenzo y Cariola, Yerba Buena, Tucuman, Argentina</p>
-              <p className="mb-2">Teléfono: +54 9 381 454-7817</p>
+              <p className="mb-2">San Lorenzo 207, Galería Mercato (esquina Cariola), Yerba Buena, Tucumán</p>
+              <p className="mb-2">
+                Teléfonos fijos: <a className="hover:underline" href="tel:+543812575591">(0381) 257-5591</a>
+                {" · "}
+                <a className="hover:underline" href="tel:+543812602602">(0381) 260-2602</a>
+              </p>
+              <p className="mb-2">
+                WhatsApp: <a className="hover:underline" href="https://wa.me/5493814547817" target="_blank" rel="noopener noreferrer">(381) 454-7817</a>
+              </p>
               <p>Email: Apotek.farmared@gmail.com</p>
             </address>
           </div>

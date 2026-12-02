@@ -32,7 +32,7 @@ export default function AboutPreview() {
               className="inline-block py-3 px-8 rounded-md font-medium transition-colors"
               style={{ backgroundColor: "#246142", color: "white" }}
             >
-              Conoce más sobre nosotros
+              Conocé más sobre nosotros
             </Link>
           </div>
           <div className="relative h-80 md:h-96 rounded-lg overflow-hidden shadow-lg">
