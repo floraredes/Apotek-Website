@@ -9,6 +9,12 @@
   --color-green-800: #1a4a32;
   --color-green-900: #0f2a1d;
   --color-whatsapp: #25d366;
+  --font-baskerville: "Libre Baskerville", serif;
+  --font-raleway: "Raleway", sans-serif;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
 }
 
 @layer base {
